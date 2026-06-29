@@ -1,0 +1,64 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #fff7f9;
+  text-align: center;
+}
+
+.top-bar {
+  background: pink;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.hero img {
+  width: 90%;
+  max-width: 300px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+h1 {
+  color: #ff4d88;
+}
+
+.price {
+  margin: 10px;
+}
+
+.old {
+  text-decoration: line-through;
+  color: gray;
+  margin-right: 10px;
+}
+
+.new {
+  color: red;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff4d88;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+.benefits, .reviews, .offer {
+  padding: 20px;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: green;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+}
